@@ -7,7 +7,7 @@
 [![Digital Twin](https://img.shields.io/badge/MuJoCo-Digital%20Twin%20Video-d0ff59.svg)](https://linusnep.github.io/ROS-Mobile-Robot/#digital-twin)
 [![Last Commit](https://img.shields.io/github/last-commit/LinusNEP/ROS-Mobile-Robot.svg)](https://github.com/LinusNEP/ROS-Mobile-Robot/commits)
 
-ROMR is an open-source, low-cost, high-payload autonomous platform designed for research, logistics, and education. This repository contains the necessary files for its design and development. ROMR utilises off-the-shelf (OTS) components, additive-manufactured parts, aluminium profiles, and a consumer hoverboard with high-torque brushless direct current (BLDC) motors. It is fully compatible with the robot operating system (ROS), has a maximum payload of 90kg, and costs less than $1500. Furthermore, ROMR offers a simple yet robust framework for contextualising simultaneous localisation and mapping (SLAM) algorithms, an essential prerequisite for autonomous robot navigation.
+ROMR is an open-source, low-cost, high-payload autonomous platform designed for research, logistics, and education. This repository contains the necessary files for its design and development. ROMR utilises off-the-shelf (OTS) components, additive-manufactured parts, aluminium profiles, and a consumer hoverboard with high-torque brushless direct current (BLDC) motors. It is fully compatible with the Robot Operating System (ROS), has a maximum payload of 90kg, and costs less than $1500. Furthermore, ROMR offers a simple yet robust framework for contextualising simultaneous localisation and mapping (SLAM) algorithms, an essential prerequisite for autonomous robot navigation.
 
 All the design, construction and software files are publicly available under the GNU GPL v3 license. A descriptive video of ROMR can be found at https://osf.io/ku8ag.
 
@@ -22,7 +22,7 @@ ROMR's CAD model and drive parameters in a MuJoCo digital twin of a 40 × 24 m w
 | Mission | What it shows |
 |---|---|
 | 1 · Language command to plan | A natural-language instruction is grounded against a scene graph and turned into a route that avoids a wet floor. |
-| 2 · Human-aware navigation | Speed and separation monitoring slows the robot near workers and stops it inside the protective field. |
+| 2 · Human-aware navigation | Speed and separation monitoring slow the robot near workers and stop it inside the protective field. |
 | 3 · Blocked aisle replanning | The lidar detects a toppled carton stack, and a new route is replanned. |
 | 4 · Fleet traffic & fault recovery | Three robots share lanes through node and edge reservations, recover from wheel slip on oil and return to charge. |
 
